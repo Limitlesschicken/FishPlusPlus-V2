@@ -142,6 +142,10 @@ public abstract class QuickMeshBuilder {
             quad(new Vec3(p1.x, p1.y, -1.0f), new Vec3(p1.x + width, p1.y, -1.0f), new Vec3(p1.x, p1.y + height, -1.0f), new Vec3(p1.x + width, p1.y + height, -1.0f), color);
         }
 
+        public void RoundedRect(Vec2 p1, int width, int height, float radius) {
+            
+        }
+
         public void Text(String text, Vec2 pos, float scale, Color color, Font font) {
             if (font == null)
                 return;

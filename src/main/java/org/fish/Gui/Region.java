@@ -1,5 +1,6 @@
 package org.fish.Gui;
 
+import org.fish.FishPlusPlusV2;
 import org.fish.Renderer.GuiRenderSystem;
 
 import java.util.ArrayList;
@@ -66,6 +67,7 @@ public class Region {
     }
 
     public void OnMouseClick(double mouseX, double mouseY, int button, boolean in) {
-        this.children.forEach(region -> {region.OnMouseClick(mouseX, mouseY, button, in);});
+        if (FishPlusPlusV2.GUI.isOpen())
+            this.children.forEach(region -> {region.OnMouseClick(mouseX, mouseY, button, in);});
     }
 }
